@@ -2,6 +2,8 @@
 
 I'm a first-year Information Technology student at Universitas Sumatera Utara, Indonesia. I enjoy building web applications, understanding how their backend works, and learning through small, practical projects. I'm currently strengthening my programming fundamentals and exploring cybersecurity.
 
+[Portfolio website](https://mattzxxyy.github.io/Portofolio/) · [Interactive sehaTI demo](https://mattzxxyy.github.io/Portofolio/demo/sehati/index.html)
+
 ## Featured projects
 
 | Project | What it does | Technology |
